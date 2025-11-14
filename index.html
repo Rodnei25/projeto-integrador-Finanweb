@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>FinanWeb - Controle Financeiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💰 FinanWeb</h1>
+    <p>Controle Financeiro para Pequenos Comerciantes</p>
+  </header>
+
+  <main>
+    <section class="form-container">
+      <select id="type">
+        <option value="receita">Receita</option>
+        <option value="despesa">Despesa</option>
+      </select>
+      <input id="description" placeholder="Descrição">
+      <input id="amount" type="number" placeholder="Valor (R$)">
+      <button onclick="addTransaction()">Adicionar</button>
+    </section>
+
+    <section class="transactions">
+      <h2>Transações</h2>
+      <ul id="transaction-list"></ul>
+    </section>
+
+    <section class="balance">
+      <h3 id="balance">Saldo: R$ 0,00</h3>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Rodnei de Lima Santos - 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
